@@ -23,7 +23,7 @@
             position: absolute;
             top: 22px;
             left: calc(50% + 24px);
-            width: 18px;
+            width: 16px;
             height: 2px;
             background: #cbd5e1;
         }
@@ -32,6 +32,17 @@
         .map-placeholder {
             background: linear-gradient(135deg, #e0f2fe, #dbeafe);
             border: 1px dashed #93c5fd;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -21px;
+            top: 6px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 3px solid white;
+            box-shadow: 0 0 0 2px currentColor;
         }
 
         ::-webkit-scrollbar { width: 6px; height: 6px; }
@@ -47,21 +58,38 @@
         <div class="relative max-w-lg mx-auto px-5 py-12 text-center">
             <div class="text-3xl mb-2">🎄🏙️</div>
             <h1 class="text-3xl font-black tracking-wider">2026 冬日南台灣小旅行</h1>
-            <p class="text-indigo-200 mt-2 text-sm font-light">6天6夜 · 台中出發 一路往南玩到高雄</p>
-            <div class="flex justify-center items-center gap-1.5 mt-4 text-xs text-indigo-200 flex-wrap">
-                <span>12/8</span><i class="fa-solid fa-arrow-right text-[10px]"></i>
-                <span>12/9</span><i class="fa-solid fa-arrow-right text-[10px]"></i>
-                <span>12/10</span><i class="fa-solid fa-arrow-right text-[10px]"></i>
-                <span>12/11</span><i class="fa-solid fa-arrow-right text-[10px]"></i>
-                <span>12/12</span><i class="fa-solid fa-arrow-right text-[10px]"></i>
+            <p class="text-indigo-200 mt-2 text-sm font-light">2026/12/8（二）－12/13（日）</p>
+            <p class="text-white mt-1 text-base font-bold">6天6夜</p>
+            <p class="text-indigo-200 mt-1 text-xs">台中・嘉義・台南・高雄・屏東</p>
+            <div class="flex justify-center items-center gap-1 mt-4 text-xs text-indigo-200 flex-wrap">
+                <span>12/8</span><i class="fa-solid fa-arrow-right text-[9px]"></i>
+                <span>12/9</span><i class="fa-solid fa-arrow-right text-[9px]"></i>
+                <span>12/10</span><i class="fa-solid fa-arrow-right text-[9px]"></i>
+                <span>12/11</span><i class="fa-solid fa-arrow-right text-[9px]"></i>
+                <span>12/12</span><i class="fa-solid fa-arrow-right text-[9px]"></i>
                 <span>12/13</span>
             </div>
         </div>
         <svg class="absolute bottom-0 w-full h-6 text-[#f8fafc]" viewBox="0 0 1440 48" preserveAspectRatio="none"><path fill="currentColor" d="M0,48 C360,0 1080,0 1440,48 L1440,48 L0,48 Z"/></svg>
     </header>
 
-    <!-- ===== 路線總覽 ===== -->
+    <!-- ===== 旅行原則 ===== -->
     <div class="max-w-lg mx-auto px-4 -mt-4 relative z-10">
+        <div class="bg-white rounded-2xl shadow-lg p-5">
+            <h2 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-3"><i class="fa-solid fa-compass mr-1"></i> 旅行原則</h2>
+            <ul class="space-y-2 text-[13px] text-gray-700">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-leaf text-green-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i><span><b>全家素食</b></span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-car text-blue-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i><span><b>爸爸負責開車及接送</b></span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-mug-hot text-amber-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i><span>有飯店早餐就慢慢享用，<b>原則上待到退房時間才離開</b></span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-person-walking text-purple-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i><span>每天安排 <b>1～2 個景點</b>，不趕行程</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-utensils text-pink-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i><span>早餐豐盛的日子，<b>午餐簡單吃</b></span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-bed text-slate-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i><span><b>六晚住宿維持原訂房</b></span></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== 移動路線 ===== -->
+    <div class="max-w-lg mx-auto px-4 mt-5">
         <div class="bg-white rounded-2xl shadow-lg p-5">
             <h2 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-4"><i class="fa-solid fa-route mr-1"></i> 移動路線</h2>
             <div class="overflow-x-auto pb-2">
@@ -83,7 +111,11 @@
                         <span class="text-[11px] text-gray-500 mt-1">12/11</span>
                     </div>
                     <div class="flex flex-col items-center mx-1.5 route-flow relative">
-                        <div class="w-11 h-11 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center text-xs font-bold">鳳山</div>
+                        <div class="w-10 h-11 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center text-[10px] font-bold leading-tight text-center">屏東</div>
+                        <span class="text-[11px] text-gray-500 mt-1">12/12</span>
+                    </div>
+                    <div class="flex flex-col items-center mx-1.5 route-flow relative">
+                        <div class="w-11 h-11 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center text-[10px] font-bold leading-tight text-center">鳳山</div>
                         <span class="text-[11px] text-gray-500 mt-1">12/12</span>
                     </div>
                     <div class="flex flex-col items-center mx-1.5">
@@ -94,8 +126,9 @@
             </div>
             <div class="mt-3 flex flex-wrap gap-2 text-xs">
                 <span class="bg-orange-100 text-orange-700 px-2 py-1 rounded-full"><i class="fa-solid fa-bed mr-1"></i>6 晚住宿已訂</span>
-                <span class="bg-emerald-100 text-emerald-700 px-2 py-1 rounded-full"><i class="fa-solid fa-leaf mr-1"></i>蔬食友善</span>
+                <span class="bg-emerald-100 text-emerald-700 px-2 py-1 rounded-full"><i class="fa-solid fa-leaf mr-1"></i>全家素食</span>
                 <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded-full"><i class="fa-solid fa-snowflake mr-1"></i>冬季行程</span>
+                <span class="bg-red-100 text-red-700 px-2 py-1 rounded-full"><i class="fa-solid fa-tree mr-1"></i>屏東聖誕燈會</span>
             </div>
         </div>
     </div>
@@ -118,11 +151,11 @@
                 <div class="flex justify-between items-center py-1.5 border-b border-gray-100">
                     <span class="text-xs text-gray-400 w-11 flex-shrink-0">12/10</span>
                     <span class="flex-1 ml-2 text-[13px]">嬉．安平</span>
-                    <span class="text-[11px] text-gray-500 flex-shrink-0">雙人房×2</span>
+                    <span class="text-[11px] text-gray-500 flex-shrink-0">豪華雙人房×2</span>
                 </div>
                 <div class="flex justify-between items-center py-1.5 border-b border-gray-100">
                     <span class="text-xs text-gray-400 w-11 flex-shrink-0">12/11</span>
-                    <span class="flex-1 ml-2 text-[13px]">康橋覺民館</span>
+                    <span class="flex-1 ml-2 text-[13px]">康橋商旅覺民館</span>
                     <span class="text-[11px] text-gray-500 flex-shrink-0">3人+2人</span>
                 </div>
                 <div class="flex justify-between items-center py-1.5 border-b border-gray-100">
@@ -135,11 +168,6 @@
                     <span class="flex-1 ml-2 text-[13px]">塔木德酒店</span>
                     <span class="text-[11px] text-gray-500 flex-shrink-0">雙人房×1</span>
                 </div>
-            </div>
-            <div class="mt-3 text-center">
-                <a href="expense-tracker.html" class="inline-block text-xs bg-gray-100 hover:bg-gray-200 text-gray-600 px-4 py-2 rounded-full transition">
-                    <i class="fa-solid fa-calculator mr-1"></i>開啟記帳分帳工具 🧾
-                </a>
             </div>
         </div>
     </div>
@@ -161,7 +189,7 @@
             <button onclick="scrollToDay('day2')" class="flex-shrink-0 bg-green-100 hover:bg-green-200 text-green-700 px-4 py-2 rounded-full text-sm font-bold transition">DAY2 12/9</button>
             <button onclick="scrollToDay('day3')" class="flex-shrink-0 bg-pink-100 hover:bg-pink-200 text-pink-700 px-4 py-2 rounded-full text-sm font-bold transition">DAY3 12/10</button>
             <button onclick="scrollToDay('day4')" class="flex-shrink-0 bg-purple-100 hover:bg-purple-200 text-purple-700 px-4 py-2 rounded-full text-sm font-bold transition">DAY4 12/11</button>
-            <button onclick="scrollToDay('day5')" class="flex-shrink-0 bg-amber-100 hover:bg-amber-200 text-amber-700 px-4 py-2 rounded-full text-sm font-bold transition">DAY5 12/12</button>
+            <button onclick="scrollToDay('day5')" class="flex-shrink-0 bg-orange-100 hover:bg-orange-200 text-orange-700 px-4 py-2 rounded-full text-sm font-bold transition">DAY5 12/12</button>
             <button onclick="scrollToDay('day6')" class="flex-shrink-0 bg-sky-100 hover:bg-sky-200 text-sky-700 px-4 py-2 rounded-full text-sm font-bold transition">DAY6 12/13</button>
         </div>
     </div>
@@ -173,13 +201,48 @@
             <button onclick="toggleDay('day1',this)" class="w-full px-5 py-4 text-left flex justify-between items-center bg-gradient-to-r from-indigo-50 to-white">
                 <div>
                     <span class="text-xs text-indigo-500 font-bold">DAY 1 · 12/8（二）</span>
-                    <h3 class="text-lg font-bold mt-0.5">台中</h3>
-                    <p class="text-xs text-gray-500 mt-0.5">台中鳳凰酒店 · 4人房 ×1 · <span class="text-indigo-500 font-medium">4 人</span></p>
+                    <h3 class="text-lg font-bold mt-0.5">台中・美食藝術之旅</h3>
+                    <p class="text-xs text-gray-500 mt-0.5">爸爸、媽媽、咏蓁、大妞 · <span class="text-indigo-500 font-medium">4 人</span></p>
                 </div>
                 <i class="fa-solid fa-chevron-down text-gray-400 transition-transform duration-300"></i>
             </button>
             <div id="day1" class="day-content px-5 py-4 border-t">
-                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mb-4">
+                <a href="https://www.google.com/maps/dir/南港車站/台中鳳凰酒店/國立臺灣美術館" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-map"></i></div>
+                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">南港 → 台中 → 國美館</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 text-xs"></i>
+                </a>
+                <ul class="space-y-4 relative pl-8">
+                    <li class="relative"><div class="timeline-dot text-indigo-500" style="color:#6366f1"></div>
+                        <p class="text-xs font-bold text-indigo-600">10:00</p>
+                        <p class="font-medium text-[15px]">🚗 南港車站集合，開車南下</p>
+                        <p class="text-xs text-gray-400 mt-0.5">途中視需要安排國道休息站</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#22c55e"></div>
+                        <p class="text-xs font-bold text-green-600">午餐（雙方案）</p>
+                        <p class="font-medium text-[15px]">🌿 <b>13:00 前抵達</b> → 樹院子</p>
+                        <p class="font-medium text-[15px] mt-1">🌿 <b>13:00 後抵達</b> → 花悅蔬香 健行店</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#f97316"></div>
+                        <p class="text-xs font-bold text-orange-600">15:00</p>
+                        <p class="font-medium text-[15px]">🏨 台中鳳凰酒店 入住</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#a855f7"></div>
+                        <p class="text-xs font-bold text-purple-600">16:00 – 17:30</p>
+                        <p class="font-medium text-[15px]">🏛️ 國立臺灣美術館</p>
+                        <p class="text-xs text-gray-400 mt-0.5">視體力決定</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#ec4899"></div>
+                        <p class="text-xs font-bold text-pink-600">18:00</p>
+                        <p class="font-medium text-[15px]">🍽️ 簡單素食晚餐</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#64748b"></div>
+                        <p class="text-xs font-bold text-slate-500">晚上</p>
+                        <p class="font-medium text-[15px]">回飯店休息</p>
+                    </li>
+                </ul>
+
+                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mt-4">
                     <div class="flex justify-between items-start gap-2">
                         <div class="flex-1">
                             <p class="font-bold text-base text-gray-800"><i class="fa-solid fa-hotel text-orange-500 mr-1.5"></i>台中鳳凰酒店</p>
@@ -197,30 +260,58 @@
                         <i class="fa-solid fa-map-location-dot"></i> 開啟 Google 地圖
                     </a>
                 </div>
-                <div class="border-2 border-dashed border-gray-200 rounded-xl p-5 text-center">
-                    <i class="fa-solid fa-pen-to-square text-gray-300 text-2xl mb-2"></i>
-                    <p class="text-sm text-gray-400 font-medium">台中景點、餐飲行程待補</p>
-                </div>
             </div>
         </div>
 
-        <!-- ================= DAY 2 · 12/9（三）台中→嘉義 ================= -->
+        <!-- ================= DAY 2 · 12/9（三）嘉義 ================= -->
         <div class="bg-white rounded-2xl shadow overflow-hidden">
             <button onclick="toggleDay('day2',this)" class="w-full px-5 py-4 text-left flex justify-between items-center bg-gradient-to-r from-green-50 to-white">
                 <div>
                     <span class="text-xs text-green-600 font-bold">DAY 2 · 12/9（三）</span>
-                    <h3 class="text-lg font-bold mt-0.5">台中 → 嘉義</h3>
-                    <p class="text-xs text-gray-500 mt-0.5">Hotel Hi 垂楊店 · 雙人房 ×2 · <span class="text-green-600 font-medium">4 人</span></p>
+                    <h3 class="text-lg font-bold mt-0.5">嘉義・文化美食之旅</h3>
+                    <p class="text-xs text-gray-500 mt-0.5">4 人 · 台中 → 嘉義</p>
                 </div>
                 <i class="fa-solid fa-chevron-down text-gray-400 transition-transform duration-300"></i>
             </button>
             <div id="day2" class="day-content px-5 py-4 border-t">
-                <a href="https://www.google.com/maps/dir/台中市/嘉義市" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
+                <a href="https://www.google.com/maps/dir/台中鳳凰酒店/國立故宮博物院南部院區/Hotel+Hi+垂楊店" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
                     <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-map"></i></div>
-                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">台中 → 嘉義</span></div>
+                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">台中 → 故宮南院 → 嘉義市</span></div>
                     <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 text-xs"></i>
                 </a>
-                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mb-4">
+                <ul class="space-y-4 relative pl-8">
+                    <li class="relative"><div class="timeline-dot" style="color:#f59e0b"></div>
+                        <p class="text-xs font-bold text-amber-600">08:00 – 10:30</p>
+                        <p class="font-medium text-[15px]">🍳 享用鳳凰酒店豪華早餐、休息</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#6366f1"></div>
+                        <p class="text-xs font-bold text-indigo-600">11:00</p>
+                        <p class="font-medium text-[15px]">🚗 退房，開車前往嘉義</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#3b82f6"></div>
+                        <p class="text-xs font-bold text-blue-600">約 12:30 – 14:30</p>
+                        <p class="font-medium text-[15px]">🏛️ 故宮南院</p>
+                        <p class="text-xs text-gray-400 mt-0.5">途中或參觀前後簡單素食午餐</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#f97316"></div>
+                        <p class="text-xs font-bold text-orange-600">15:00 – 15:30</p>
+                        <p class="font-medium text-[15px]">🏨 Hotel Hi 入住</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#64748b"></div>
+                        <p class="text-xs font-bold text-slate-500">下午</p>
+                        <p class="font-medium text-[15px]">飯店休息</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#ec4899"></div>
+                        <p class="text-xs font-bold text-pink-600">17:30</p>
+                        <p class="font-medium text-[15px]">🍢 晚餐：餐烤蔬素食串燒</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#8b5cf6"></div>
+                        <p class="text-xs font-bold text-violet-600">選配</p>
+                        <p class="font-medium text-[15px]">🌃 文化路夜市</p>
+                    </li>
+                </ul>
+
+                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mt-4">
                     <div class="flex justify-between items-start gap-2">
                         <div class="flex-1">
                             <p class="font-bold text-base text-gray-800"><i class="fa-solid fa-hotel text-orange-500 mr-1.5"></i>Hotel Hi 垂楊店</p>
@@ -238,38 +329,69 @@
                         <i class="fa-solid fa-map-location-dot"></i> 開啟 Google 地圖
                     </a>
                 </div>
-                <div class="border-2 border-dashed border-gray-200 rounded-xl p-5 text-center">
-                    <i class="fa-solid fa-pen-to-square text-gray-300 text-2xl mb-2"></i>
-                    <p class="text-sm text-gray-400 font-medium">嘉義景點、餐飲行程待補</p>
-                </div>
             </div>
         </div>
 
-        <!-- ================= DAY 3 · 12/10（四）嘉義→台南 ================= -->
+        <!-- ================= DAY 3 · 12/10（四）台南 ================= -->
         <div class="bg-white rounded-2xl shadow overflow-hidden">
             <button onclick="toggleDay('day3',this)" class="w-full px-5 py-4 text-left flex justify-between items-center bg-gradient-to-r from-pink-50 to-white">
                 <div>
                     <span class="text-xs text-pink-500 font-bold">DAY 3 · 12/10（四）</span>
-                    <h3 class="text-lg font-bold mt-0.5">嘉義 → 台南</h3>
-                    <p class="text-xs text-gray-500 mt-0.5">嬉．安平 · 雙人房 ×2（升級豪華）· <span class="text-pink-500 font-medium">4 人</span></p>
+                    <h3 class="text-lg font-bold mt-0.5">台南・歐式藝術之旅</h3>
+                    <p class="text-xs text-gray-500 mt-0.5">4 人 · 嘉義 → 台南仁德</p>
                 </div>
                 <i class="fa-solid fa-chevron-down text-gray-400 transition-transform duration-300"></i>
             </button>
             <div id="day3" class="day-content px-5 py-4 border-t">
-                <a href="https://www.google.com/maps/dir/嘉義市/台南市安平區" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
+                <a href="https://www.google.com/maps/dir/Hotel+Hi+垂楊店/奇美博物館/嬉安平" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
                     <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-map"></i></div>
-                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">嘉義 → 台南安平</span></div>
+                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">嘉義 → 奇美博物館 → 安平</span></div>
                     <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 text-xs"></i>
                 </a>
-                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mb-4">
+                <ul class="space-y-4 relative pl-8">
+                    <li class="relative"><div class="timeline-dot" style="color:#f59e0b"></div>
+                        <p class="text-xs font-bold text-amber-600">08:30 – 10:30</p>
+                        <p class="font-medium text-[15px]">🍳 飯店早餐、整理行李</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#6366f1"></div>
+                        <p class="text-xs font-bold text-indigo-600">11:00</p>
+                        <p class="font-medium text-[15px]">🚗 退房，開車前往台南仁德</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#22c55e"></div>
+                        <p class="text-xs font-bold text-green-600">12:15 – 13:30</p>
+                        <p class="font-medium text-[15px]">🌿 簡單素食午餐</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#a855f7"></div>
+                        <p class="text-xs font-bold text-purple-600">13:30 – 15:30</p>
+                        <p class="font-medium text-[15px]">🎨 奇美博物館</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#f97316"></div>
+                        <p class="text-xs font-bold text-orange-600">16:00 – 16:30</p>
+                        <p class="font-medium text-[15px]">🏨 嬉．安平入住</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#64748b"></div>
+                        <p class="text-xs font-bold text-slate-500">下午</p>
+                        <p class="font-medium text-[15px]">享受豪華房、休息</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#ec4899"></div>
+                        <p class="text-xs font-bold text-pink-600">18:00</p>
+                        <p class="font-medium text-[15px]">🍽️ 安平素食晚餐</p>
+                        <div class="mt-2 bg-pink-50 border border-pink-200 rounded-lg p-2.5 text-xs text-pink-800">
+                            <p class="font-bold mb-1"><i class="fa-solid fa-list-ul mr-1"></i>候選（待確認）</p>
+                            <p>古密蔬食 ／ 素心齋 ／ 紅番茄素食</p>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mt-4">
                     <div class="flex justify-between items-start gap-2">
                         <div class="flex-1">
                             <p class="font-bold text-base text-gray-800"><i class="fa-solid fa-hotel text-orange-500 mr-1.5"></i>嬉．安平</p>
                             <p class="text-xs text-gray-600 mt-1">台南市安平區安億路288號</p>
                         </div>
-                        <span class="bg-pink-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold whitespace-nowrap">雙人房 ×2</span>
+                        <span class="bg-pink-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold whitespace-nowrap">豪華雙人房 ×2</span>
                     </div>
-                    <p class="text-[11px] text-pink-700 bg-pink-100 rounded px-2 py-1 mt-2"><i class="fa-solid fa-star mr-1"></i>已升級豪華房</p>
+                    <p class="text-[11px] text-pink-700 bg-pink-100 rounded px-2 py-1 mt-2"><i class="fa-solid fa-triangle-exclamation mr-1"></i>此館<b>無早餐</b>（12/11 早上需自理）</p>
                     <div class="grid grid-cols-2 gap-y-2 gap-x-3 mt-3 text-xs text-gray-700">
                         <div><i class="fa-solid fa-right-to-bracket text-orange-400 mr-1"></i>入住 16:00</div>
                         <div><i class="fa-solid fa-right-from-bracket text-orange-400 mr-1"></i>退房 11:00</div>
@@ -280,33 +402,69 @@
                         <i class="fa-solid fa-map-location-dot"></i> 開啟 Google 地圖
                     </a>
                 </div>
-                <div class="border-2 border-dashed border-gray-200 rounded-xl p-5 text-center">
-                    <i class="fa-solid fa-pen-to-square text-gray-300 text-2xl mb-2"></i>
-                    <p class="text-sm text-gray-400 font-medium">台南景點、餐飲行程待補</p>
-                </div>
             </div>
         </div>
 
-        <!-- ================= DAY 4 · 12/11（五）台南→高雄 ================= -->
+        <!-- ================= DAY 4 · 12/11（五）高雄 ================= -->
         <div class="bg-white rounded-2xl shadow overflow-hidden">
             <button onclick="toggleDay('day4',this)" class="w-full px-5 py-4 text-left flex justify-between items-center bg-gradient-to-r from-purple-50 to-white">
                 <div>
                     <span class="text-xs text-purple-500 font-bold">DAY 4 · 12/11（五）</span>
-                    <h3 class="text-lg font-bold mt-0.5">台南 → 高雄</h3>
-                    <p class="text-xs text-gray-500 mt-0.5">康橋覺民館 · 3人房 + 2人房 · <span class="text-purple-500 font-medium">5 人</span> <span class="text-purple-400 text-[11px]">（小妞加入）</span></p>
+                    <h3 class="text-lg font-bold mt-0.5">高雄・小妞歸隊日</h3>
+                    <p class="text-xs text-gray-500 mt-0.5">4 人 → <span class="text-purple-500 font-medium">5 人</span> · 台南 → 高雄</p>
                 </div>
                 <i class="fa-solid fa-chevron-down text-gray-400 transition-transform duration-300"></i>
             </button>
             <div id="day4" class="day-content px-5 py-4 border-t">
-                <a href="https://www.google.com/maps/dir/台南市安平區/高雄市三民區" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
+                <a href="https://www.google.com/maps/dir/嬉安平/輔英科技大學/康橋商旅覺民館" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
                     <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-map"></i></div>
-                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">台南 → 高雄</span></div>
+                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">安平 → 輔英科大 → 康橋</span></div>
                     <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 text-xs"></i>
                 </a>
-                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mb-4">
+
+                <div class="bg-purple-50 border border-purple-200 rounded-xl p-3 mb-4 text-xs text-purple-800">
+                    <i class="fa-solid fa-circle-info mr-1"></i><b>本日不安排觀光景點</b>，以休息、接送小妞為主
+                </div>
+
+                <ul class="space-y-4 relative pl-8">
+                    <li class="relative"><div class="timeline-dot" style="color:#f59e0b"></div>
+                        <p class="text-xs font-bold text-amber-600">無早餐</p>
+                        <p class="font-medium text-[15px]">09:00 – 11:00 睡到自然醒</p>
+                        <p class="text-xs text-gray-400 mt-0.5">簡單麵包、豆漿墊胃</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#6366f1"></div>
+                        <p class="text-xs font-bold text-indigo-600">11:00</p>
+                        <p class="font-medium text-[15px]">🚗 退房，開車前往高雄</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#22c55e"></div>
+                        <p class="text-xs font-bold text-green-600">12:00 – 13:00</p>
+                        <p class="font-medium text-[15px]">🌿 素食午餐</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#ec4899"></div>
+                        <p class="text-xs font-bold text-pink-600">13:30 – 14:30</p>
+                        <p class="font-medium text-[15px]">🎓 前往輔英科技大學接小妞</p>
+                        <p class="text-xs text-gray-400 mt-0.5">依實際下課時間調整；若小妞未吃午餐，改成接到後五人一起吃</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#f97316"></div>
+                        <p class="text-xs font-bold text-orange-600">15:00 – 15:30</p>
+                        <p class="font-medium text-[15px]">🏨 康橋覺民館入住</p>
+                        <p class="text-xs text-gray-400 mt-0.5">享用下午茶、冰淇淋及咖啡</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#64748b"></div>
+                        <p class="text-xs font-bold text-slate-500">下午</p>
+                        <p class="font-medium text-[15px]">自由活動、午睡、洗衣、休息</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#8b5cf6"></div>
+                        <p class="text-xs font-bold text-violet-600">晚上</p>
+                        <p class="font-medium text-[15px]">🍽️ 飯店晚點心</p>
+                        <p class="text-xs text-gray-400 mt-0.5">素食不足再外帶補餐</p>
+                    </li>
+                </ul>
+
+                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mt-4">
                     <div class="flex justify-between items-start gap-2">
                         <div class="flex-1">
-                            <p class="font-bold text-base text-gray-800"><i class="fa-solid fa-hotel text-orange-500 mr-1.5"></i>康橋覺民館</p>
+                            <p class="font-bold text-base text-gray-800"><i class="fa-solid fa-hotel text-orange-500 mr-1.5"></i>康橋商旅覺民館</p>
                             <p class="text-xs text-gray-600 mt-1">高雄市三民區覺民路291號</p>
                         </div>
                         <span class="bg-purple-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold whitespace-nowrap">3人 + 2人</span>
@@ -320,40 +478,91 @@
                         <div class="flex justify-between"><span><i class="fa-solid fa-receipt text-purple-400 mr-1"></i>3人房 訂單</span><span class="font-bold">1804934335</span></div>
                         <div class="flex justify-between"><span><i class="fa-solid fa-receipt text-purple-400 mr-1"></i>2人房 訂單</span><span class="font-bold">1804937769</span></div>
                     </div>
+                    <p class="text-[11px] text-amber-800 bg-amber-100 rounded px-2 py-1 mt-2"><i class="fa-solid fa-utensils mr-1"></i><b>待確認：</b>康橋無五辛素食餐點供應</p>
                     <a href="https://www.google.com/maps/search/?api=1&query=康橋商旅覺民館+高雄市三民區覺民路291號" target="_blank" class="mt-3 flex items-center justify-center gap-2 bg-white border border-orange-300 text-orange-700 rounded-lg py-2 text-xs font-bold hover:bg-orange-100 transition">
                         <i class="fa-solid fa-map-location-dot"></i> 開啟 Google 地圖
                     </a>
                 </div>
-                <div class="border-2 border-dashed border-gray-200 rounded-xl p-5 text-center">
-                    <i class="fa-solid fa-pen-to-square text-gray-300 text-2xl mb-2"></i>
-                    <p class="text-sm text-gray-400 font-medium">高雄景點、餐飲行程待補</p>
-                </div>
             </div>
         </div>
 
-        <!-- ================= DAY 5 · 12/12（六）高雄→鳳山 ================= -->
+        <!-- ================= DAY 5 · 12/12（六）高雄 × 屏東 ================= -->
         <div class="bg-white rounded-2xl shadow overflow-hidden">
-            <button onclick="toggleDay('day5',this)" class="w-full px-5 py-4 text-left flex justify-between items-center bg-gradient-to-r from-amber-50 to-white">
+            <button onclick="toggleDay('day5',this)" class="w-full px-5 py-4 text-left flex justify-between items-center bg-gradient-to-r from-orange-50 to-white">
                 <div>
-                    <span class="text-xs text-amber-600 font-bold">DAY 5 · 12/12（六）</span>
-                    <h3 class="text-lg font-bold mt-0.5">高雄 → 鳳山</h3>
-                    <p class="text-xs text-gray-500 mt-0.5">花鄉商務汽車旅館 鳳山店 · 家庭房 ×1 · <span class="text-amber-600 font-medium">5 人</span></p>
+                    <span class="text-xs text-orange-500 font-bold">DAY 5 · 12/12（六）</span>
+                    <h3 class="text-lg font-bold mt-0.5">高雄 × 屏東・漫畫聖誕之旅</h3>
+                    <p class="text-xs text-gray-500 mt-0.5">白天暫定 4 人 · <span class="text-orange-500 font-medium">方案 C</span></p>
                 </div>
                 <i class="fa-solid fa-chevron-down text-gray-400 transition-transform duration-300"></i>
             </button>
             <div id="day5" class="day-content px-5 py-4 border-t">
-                <a href="https://www.google.com/maps/dir/高雄市三民區/高雄市鳳山區" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
+                <a href="https://www.google.com/maps/dir/康橋商旅覺民館/高雄市立圖書館/屏東縣立體育館/花鄉商務汽車旅館鳳山店" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
                     <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-map"></i></div>
-                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">高雄 → 鳳山</span></div>
+                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">高雄 → 漫畫圖書館 → 屏東 → 鳳山</span></div>
                     <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 text-xs"></i>
                 </a>
-                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mb-4">
+
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 mb-4 text-xs text-amber-800">
+                    <i class="fa-solid fa-circle-info mr-1"></i>白天暫定 4 人，<b>媽媽北返後是否南返尚未確定</b>。如爸爸疲累、天氣不佳或媽媽需要接送，屏東行程可彈性調整。
+                </div>
+
+                <ul class="space-y-4 relative pl-8">
+                    <li class="relative"><div class="timeline-dot" style="color:#f59e0b"></div>
+                        <p class="text-xs font-bold text-amber-600">08:00</p>
+                        <p class="font-medium text-[15px]">🍳 飯店早餐</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#ef4444"></div>
+                        <p class="text-xs font-bold text-red-600">09:00</p>
+                        <p class="font-medium text-[15px]">🚄 暫定送媽媽至高鐵左營站</p>
+                        <p class="text-xs text-gray-400 mt-0.5">10:00 左右北返板橋（確切時刻待確認）</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#64748b"></div>
+                        <p class="text-xs font-bold text-slate-500">10:00</p>
+                        <p class="font-medium text-[15px]">其他人返回康橋休息</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#6366f1"></div>
+                        <p class="text-xs font-bold text-indigo-600">12:00</p>
+                        <p class="font-medium text-[15px]">🚗 退房</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#22c55e"></div>
+                        <p class="text-xs font-bold text-green-600">12:00 – 13:00</p>
+                        <p class="font-medium text-[15px]">🌿 簡單素食午餐</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#a855f7"></div>
+                        <p class="text-xs font-bold text-purple-600">13:00 – 15:30</p>
+                        <p class="font-medium text-[15px]">📚 高雄漫畫圖書館</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#f97316"></div>
+                        <p class="text-xs font-bold text-orange-600">15:30</p>
+                        <p class="font-medium text-[15px]">🚗 開車前往屏東</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#22c55e"></div>
+                        <p class="text-xs font-bold text-green-600">16:45 – 17:30</p>
+                        <p class="font-medium text-[15px]">🌿 屏東素食晚餐</p>
+                        <p class="text-xs text-gray-400 mt-0.5">餐廳待選</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#ef4444"></div>
+                        <p class="text-xs font-bold text-red-600">17:30 – 19:00</p>
+                        <p class="font-medium text-[15px]">🎄 屏東聖誕燈會</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#6366f1"></div>
+                        <p class="text-xs font-bold text-indigo-600">19:00</p>
+                        <p class="font-medium text-[15px]">🚗 開車返回鳳山</p>
+                    </li>
+                    <li class="relative"><div class="timeline-dot" style="color:#f97316"></div>
+                        <p class="text-xs font-bold text-orange-600">20:00 左右</p>
+                        <p class="font-medium text-[15px]">🏨 花鄉商旅入住</p>
+                    </li>
+                </ul>
+
+                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mt-4">
                     <div class="flex justify-between items-start gap-2">
                         <div class="flex-1">
                             <p class="font-bold text-base text-gray-800"><i class="fa-solid fa-hotel text-orange-500 mr-1.5"></i>花鄉商務汽車旅館 鳳山店</p>
                             <p class="text-xs text-gray-600 mt-1">高雄市鳳山區誠義路122號</p>
                         </div>
-                        <span class="bg-amber-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold whitespace-nowrap">家庭房 ×1</span>
+                        <span class="bg-orange-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold whitespace-nowrap">家庭房 ×1</span>
                     </div>
                     <div class="grid grid-cols-2 gap-y-2 gap-x-3 mt-3 text-xs text-gray-700">
                         <div><i class="fa-solid fa-right-to-bracket text-orange-400 mr-1"></i>入住 18:00</div>
@@ -362,35 +571,87 @@
                         <div class="col-span-2"><i class="fa-solid fa-receipt text-orange-400 mr-1"></i>1804996960</div>
                         <div class="col-span-2 text-[11px] text-gray-500 pl-5">外部房型編號 1128152719593981</div>
                     </div>
-                    <p class="text-[11px] text-amber-800 bg-amber-100 rounded px-2 py-1 mt-2"><i class="fa-solid fa-clock mr-1"></i>18:00 才可入住，白天行程請留意</p>
+                    <p class="text-[11px] text-amber-800 bg-amber-100 rounded px-2 py-1 mt-2"><i class="fa-solid fa-triangle-exclamation mr-1"></i><b>待確認：</b>家庭房入住人數、晚入住保留時間</p>
                     <a href="https://www.google.com/maps/search/?api=1&query=花鄉商務汽車旅館鳳山店+高雄市鳳山區誠義路122號" target="_blank" class="mt-3 flex items-center justify-center gap-2 bg-white border border-orange-300 text-orange-700 rounded-lg py-2 text-xs font-bold hover:bg-orange-100 transition">
                         <i class="fa-solid fa-map-location-dot"></i> 開啟 Google 地圖
                     </a>
                 </div>
-                <div class="border-2 border-dashed border-gray-200 rounded-xl p-5 text-center">
-                    <i class="fa-solid fa-pen-to-square text-gray-300 text-2xl mb-2"></i>
-                    <p class="text-sm text-gray-400 font-medium">高雄、鳳山景點與餐飲行程待補</p>
-                </div>
             </div>
         </div>
 
-        <!-- ================= DAY 6 · 12/13（日）鳳山→台南 ================= -->
+        <!-- ================= DAY 6 · 12/13（日）返程 ================= -->
         <div class="bg-white rounded-2xl shadow overflow-hidden">
             <button onclick="toggleDay('day6',this)" class="w-full px-5 py-4 text-left flex justify-between items-center bg-gradient-to-r from-sky-50 to-white">
                 <div>
                     <span class="text-xs text-sky-600 font-bold">DAY 6 · 12/13（日）</span>
-                    <h3 class="text-lg font-bold mt-0.5">鳳山 → 台南</h3>
-                    <p class="text-xs text-gray-500 mt-0.5">塔木德酒店 · 雙人房 ×1 · <span class="text-sky-600 font-medium">2 人</span> <span class="text-sky-400 text-[11px]">（爸媽）</span></p>
+                    <h3 class="text-lg font-bold mt-0.5">家庭返程日</h3>
+                    <p class="text-xs text-gray-500 mt-0.5">分流返家 · 兩個方案</p>
                 </div>
                 <i class="fa-solid fa-chevron-down text-gray-400 transition-transform duration-300"></i>
             </button>
             <div id="day6" class="day-content px-5 py-4 border-t">
-                <a href="https://www.google.com/maps/dir/高雄市鳳山區/台南市東區" target="_blank" class="map-placeholder rounded-xl p-3 mb-4 flex items-center gap-3 hover:shadow transition">
-                    <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-map"></i></div>
-                    <div class="flex-1 text-sm"><span class="font-medium">查看路線 </span><span class="text-gray-500">鳳山 → 台南</span></div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 text-xs"></i>
-                </a>
-                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 mb-4">
+
+                <!-- 成員分流 -->
+                <div class="bg-sky-50 border border-sky-200 rounded-xl p-4 mb-4">
+                    <p class="text-xs font-bold text-sky-700 mb-2.5"><i class="fa-solid fa-people-group mr-1"></i>成員動向</p>
+                    <div class="space-y-2 text-xs text-gray-700">
+                        <div class="flex items-start gap-2">
+                            <i class="fa-solid fa-train text-sky-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i>
+                            <span><b>咏蓁、大妞</b> → 高雄車站搭台鐵回松山</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <i class="fa-solid fa-car text-sky-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i>
+                            <span><b>小妞</b> → 爸爸開車送回輔英科技大學（傍晚前抵達）</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <i class="fa-solid fa-bed text-sky-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i>
+                            <span><b>爸爸</b> → 完成接送後前往台南住宿</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <i class="fa-solid fa-question text-sky-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i>
+                            <span><b>媽媽</b> → 依週六是否南返決定是否同行</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 方案 A -->
+                <div class="border border-slate-200 rounded-xl p-4 mb-3">
+                    <div class="flex items-center justify-between mb-3">
+                        <p class="font-bold text-sm text-slate-700"><i class="fa-solid fa-clock mr-1.5"></i>方案 A</p>
+                        <span class="bg-slate-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold">12:28 高雄出發</span>
+                    </div>
+                    <ul class="space-y-2.5 text-[13px] text-gray-700">
+                        <li class="flex gap-2"><span class="text-slate-400 font-mono text-xs w-14 flex-shrink-0">09:00-10:30</span><span>早餐、整理行李</span></li>
+                        <li class="flex gap-2"><span class="text-slate-400 font-mono text-xs w-14 flex-shrink-0">11:00</span><span>提早退房</span></li>
+                        <li class="flex gap-2"><span class="text-slate-400 font-mono text-xs w-14 flex-shrink-0">11:45</span><span>爸爸送咏蓁、大妞到高雄車站</span></li>
+                        <li class="flex gap-2"><span class="text-slate-400 font-mono text-xs w-14 flex-shrink-0">12:28</span><span class="font-bold">搭台鐵北上松山</span>（可外帶素食便當上車）</li>
+                        <li class="flex gap-2"><span class="text-slate-400 font-mono text-xs w-14 flex-shrink-0">12:30-13:30</span><span>爸爸與小妞午餐</span></li>
+                        <li class="flex gap-2"><span class="text-slate-400 font-mono text-xs w-14 flex-shrink-0">14:00-14:30</span><span>送小妞回輔英</span></li>
+                        <li class="flex gap-2"><span class="text-slate-400 font-mono text-xs w-14 flex-shrink-0">15:30-16:00</span><span>爸爸抵達台南飯店</span></li>
+                        <li class="flex gap-2"><span class="text-slate-400 font-mono text-xs w-14 flex-shrink-0">18:00</span><span>台南素食晚餐</span></li>
+                    </ul>
+                </div>
+
+                <!-- 方案 B（優先） -->
+                <div class="border-2 border-sky-400 rounded-xl p-4 mb-4 bg-sky-50/50">
+                    <div class="flex items-center justify-between mb-3">
+                        <p class="font-bold text-sm text-sky-700"><i class="fa-solid fa-star mr-1.5"></i>方案 B（優先）</p>
+                        <span class="bg-sky-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold">15:55 高雄出發</span>
+                    </div>
+                    <ul class="space-y-2.5 text-[13px] text-gray-700">
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">09:00-11:30</span><span>早餐、悠閒休息</span></li>
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">12:00</span><span>退房</span></li>
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">12:15-13:30</span><span>家庭素食午餐</span></li>
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">13:45-14:15</span><span>爸爸送小妞回輔英</span></li>
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">14:15-15:15</span><span>爸爸送咏蓁、大妞到高雄車站</span></li>
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">15:55</span><span class="font-bold">搭台鐵北上松山</span></li>
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">16:00</span><span>爸爸開車前往台南</span></li>
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">17:30 左右</span><span>塔木德酒店入住</span></li>
+                        <li class="flex gap-2"><span class="text-sky-400 font-mono text-xs w-14 flex-shrink-0">18:00</span><span>台南素食晚餐</span></li>
+                    </ul>
+                </div>
+
+                <div class="bg-orange-50 border border-orange-200 rounded-xl p-4">
                     <div class="flex justify-between items-start gap-2">
                         <div class="flex-1">
                             <p class="font-bold text-base text-gray-800"><i class="fa-solid fa-hotel text-orange-500 mr-1.5"></i>塔木德酒店</p>
@@ -400,45 +661,71 @@
                     </div>
                     <div class="grid grid-cols-2 gap-y-2 gap-x-3 mt-3 text-xs text-gray-700">
                         <div><i class="fa-solid fa-right-to-bracket text-orange-400 mr-1"></i>入住 15:00</div>
-                        <div><i class="fa-solid fa-right-from-bracket text-orange-400 mr-1"></i>退房 11:00</div>
+                        <div><i class="fa-solid fa-right-from-bracket text-orange-400 mr-1"></i>隔日退房 11:00</div>
                         <div class="col-span-2"><i class="fa-solid fa-phone text-orange-400 mr-1"></i><a href="tel:062958596" class="hover:underline">06-2958596</a> / <a href="tel:062688288" class="hover:underline">06-2688288</a></div>
                         <div class="col-span-2"><i class="fa-solid fa-receipt text-orange-400 mr-1"></i>1805040281</div>
                     </div>
+                    <p class="text-[11px] text-slate-600 bg-white rounded px-2 py-1 mt-2">爸爸入住，媽媽視情況同行</p>
                     <a href="https://www.google.com/maps/search/?api=1&query=塔木德酒店+台南市東區裕學路90號" target="_blank" class="mt-3 flex items-center justify-center gap-2 bg-white border border-orange-300 text-orange-700 rounded-lg py-2 text-xs font-bold hover:bg-orange-100 transition">
                         <i class="fa-solid fa-map-location-dot"></i> 開啟 Google 地圖
                     </a>
                 </div>
-                <div class="bg-sky-50 border border-sky-200 rounded-xl p-4 mb-4">
-                    <p class="text-xs font-bold text-sky-700 mb-2.5"><i class="fa-solid fa-people-group mr-1"></i>12/13 成員動向</p>
-                    <div class="space-y-2 text-xs text-gray-700">
-                        <div class="flex items-start gap-2">
-                            <i class="fa-solid fa-train text-sky-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i>
-                            <span><b>咏蓁 + 大妞</b> → 搭火車回台北</span>
-                        </div>
-                        <div class="flex items-start gap-2">
-                            <i class="fa-solid fa-school text-sky-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i>
-                            <span><b>小妞</b> → 回學校</span>
-                        </div>
-                        <div class="flex items-start gap-2">
-                            <i class="fa-solid fa-bed text-sky-500 mt-0.5 w-3.5 text-center flex-shrink-0"></i>
-                            <span><b>爸媽</b> → 續住塔木德（雙人房 ×1）</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="border-2 border-dashed border-gray-200 rounded-xl p-5 text-center">
-                    <i class="fa-solid fa-pen-to-square text-gray-300 text-2xl mb-2"></i>
-                    <p class="text-sm text-gray-400 font-medium">台南景點、餐飲行程待補</p>
-                    <p class="text-[11px] text-gray-400 mt-1">12/14（一）退房</p>
-                </div>
             </div>
         </div>
 
+        <!-- ===== 餐食總覽 ===== -->
+        <div class="bg-white rounded-2xl shadow p-5">
+            <h2 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-3"><i class="fa-solid fa-utensils mr-1 text-green-500"></i> 餐食總覽</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs">
+                    <thead>
+                        <tr class="border-b border-gray-200">
+                            <th class="text-left py-2 pr-2 font-bold text-gray-500 w-14">日期</th>
+                            <th class="text-left py-2 px-1 font-bold text-gray-500">早餐</th>
+                            <th class="text-left py-2 px-1 font-bold text-gray-500">午餐</th>
+                            <th class="text-left py-2 pl-1 font-bold text-gray-500">晚餐</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="border-b border-gray-50"><td class="py-2 pr-2 text-gray-400">12/8</td><td class="py-2 px-1">自理</td><td class="py-2 px-1">樹院子／花悅蔬香</td><td class="py-2 pl-1">簡單素食</td></tr>
+                        <tr class="border-b border-gray-50"><td class="py-2 pr-2 text-gray-400">12/9</td><td class="py-2 px-1">鳳凰酒店</td><td class="py-2 px-1">簡單素食</td><td class="py-2 pl-1">餐烤蔬</td></tr>
+                        <tr class="border-b border-gray-50"><td class="py-2 pr-2 text-gray-400">12/10</td><td class="py-2 px-1">Hotel Hi</td><td class="py-2 px-1">簡單素食</td><td class="py-2 pl-1">安平蔬食</td></tr>
+                        <tr class="border-b border-gray-50"><td class="py-2 pr-2 text-gray-400">12/11</td><td class="py-2 px-1">簡單墊胃</td><td class="py-2 px-1">素食正餐</td><td class="py-2 pl-1">康橋晚點心＋備餐</td></tr>
+                        <tr class="border-b border-gray-50"><td class="py-2 pr-2 text-gray-400">12/12</td><td class="py-2 px-1">康橋早餐</td><td class="py-2 px-1">簡單素食</td><td class="py-2 pl-1">屏東蔬食</td></tr>
+                        <tr><td class="py-2 pr-2 text-gray-400">12/13</td><td class="py-2 px-1">早餐</td><td class="py-2 px-1">家庭素食／依車次分流</td><td class="py-2 pl-1">各自安排</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- ===== 尚待確認 ===== -->
+        <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-5">
+            <h2 class="text-sm font-bold text-amber-800 mb-3"><i class="fa-solid fa-clipboard-question mr-1"></i> 尚待確認（9 項）</h2>
+            <ul class="space-y-2 text-[13px] text-amber-900">
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>媽媽 12/12 高鐵確切時間及是否當天南返</span></li>
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>小妞 12/11 下課時間</span></li>
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>12/10 安平晚餐（古密蔬食／素心齋／紅番茄）</span></li>
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>12/11 素食午餐</span></li>
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>12/12 屏東素食晚餐</span></li>
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>12/13 午餐及台鐵車次、餘票、抵達松山時間</span></li>
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>康橋無五辛素食餐點供應</span></li>
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>花鄉家庭房入住人數及晚入住保留時間</span></li>
+                <li class="flex gap-2"><span class="text-amber-400 flex-shrink-0">●</span><span>餐廳當日營業、景點開放及活動時間</span></li>
+            </ul>
+        </div>
+
+        <!-- 備註 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-600 leading-relaxed">
+            <i class="fa-solid fa-circle-info mr-1 text-slate-400"></i>
+            所有車程與未訂定的時間皆為規劃估算，依當日交通及家人體力彈性調整。
+        </div>
+
         <!-- 總結 -->
-        <div class="bg-gradient-to-r from-slate-700 to-indigo-600 rounded-2xl p-5 text-white text-center shadow-lg">
+        <div class="bg-gradient-to-r from-slate-700 to-indigo-600 rounded-2xl p-6 text-white text-center shadow-lg">
             <div class="text-2xl mb-2">🎉</div>
-            <h3 class="font-bold text-lg">出發前準備</h3>
-            <p class="text-indigo-200 text-sm mt-1">住宿全數訂好，行程景點待補</p>
-            <div class="flex justify-center gap-6 mt-3 text-xs">
+            <h3 class="font-bold text-lg">旅行宗旨</h3>
+            <p class="text-indigo-100 text-base mt-2 font-medium tracking-wide">慢慢走、好好吃、開心陪伴</p>
+            <div class="flex justify-center gap-5 mt-4 text-xs">
                 <div><span class="font-black text-xl">6</span><br>天</div>
                 <div><span class="font-black text-xl">6</span><br>夜</div>
                 <div><span class="font-black text-xl">5</span><br>城市</div>
